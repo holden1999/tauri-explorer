@@ -1,0 +1,57 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo
+Cargo.lock
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# Application specific
+*.log
+
+# Windows
+*.exe
+*.dll
+*.lib
+*.manifest
+
+# macOS
+*.app
+
+# Linux
+*.AppImage
+*.snap
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+
+# Test files
+test_output/
+*.test
+
+# Coverage
+coverage/
+*.profraw
+*.profdata
+
+# Documentation build
+docs/_build/
+/site/
+
+# Environment files
+.env
+.env.local

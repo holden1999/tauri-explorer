@@ -1,0 +1,28 @@
+[package]
+name = "fastfile"
+version = "0.1.0"
+edition = "2021"
+description = "Fast, minimalist file manager built with egui and Rust"
+
+[dependencies]
+egui = "0.33"
+eframe = { version = "0.33", features = ["default_fonts"] }
+egui_extras = "0.33"
+tokio = { version = "1", features = ["full", "rt-multi-thread"] }
+notify = "8"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "bmp", "ico"] }
+syntect = { version = "5", default-features = false, features = ["default-fancy"] }
+directories = "6"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+walkdir = "2"
+anyhow = "1"
+chrono = "0.4"
+bytesize = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+codegen-units = 1
+panic = "abort"
